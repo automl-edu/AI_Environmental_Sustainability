@@ -1,0 +1,7 @@
+method,device,predicted_PCE_pct
+Single-source evaporation,FTO/SnO2/Cs0.04FA0.96PbI3/Spiro-OMeTAD/Au,25.44
+Co-evaporation,FTO/SnO2/Cs0.04FA0.96PbI3/Spiro-OMeTAD/Au,26.11
+Sequential evaporation,FTO/SnO2/Cs0.04FA0.96PbI3/Spiro-OMeTAD/Au,26.21
+Evaporation-gas,FTO/SnO2/Cs0.04FA0.96PbI3/Spiro-OMeTAD/Au,25.36
+Evaporation-solution,FTO/SnO2/Cs0.04FA0.96PbI3/Spiro-OMeTAD/Au,25.76
+Solution-evaporation,FTO/SnO2/Cs0.04FA0.96PbI3/Spiro-OMeTAD/Au,25.79

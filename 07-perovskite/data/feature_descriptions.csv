@@ -1,0 +1,24 @@
+Features,Description
+Method,"Co-evaporation, Sequential vapor deposition, Evaporation-gas, Single-source evaporation, Evaporation-solution and Solution-evaporation"
+Sub_WF,Work function of substrate materials
+ETL_HOMO_1,HOMO of the first ETL layer
+ETL_LUMO_1,LUMO of the first ETL layer
+ETL_HOMO_2,HOMO of the second ETL layer
+ETL_LUMO_2,LUMO of the second ETL layer
+MA_ratio,Ratio of MA cations to all cations in the perovskites
+FA_ratio,Ratio of FA cations to all cations in the perovskites
+Cs_ratio,Ratio of Cs cations to all cations in the perovskites
+I_ratio,Ratio of I anions to all anions in the perovskites
+Br_ratio,Ratio of Br anions to all anions in the perovskites
+HTL_HOMO_1,HOMO of the first HTL layer
+HTL_LUMO_1,LUMO of the first HTL layer
+HTL_HOMO_2,HOMO of the second HTL layer
+HTL_LUMO_2,LUMO of the second HTL layer
+Ele_WF,Work function of back electrode materials
+AX_evaporation rate,The evaporation rate of halogenated cations in perovskite precursors
+BX2_ evaporation rate,The evaporation rate of halogenated lead in perovskite precursors
+Annealing temperature,Annealing temperature of perovskite films
+Annealing time,Annealing time of perovskite films
+Pressure,Chamber pressure for the evaporation of perovskite precursors
+Perovskite thickness,The thickness of the formed perovskite film
+Device area,The mask area of the J-V test of the device

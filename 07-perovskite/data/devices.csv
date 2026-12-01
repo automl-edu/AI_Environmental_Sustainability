@@ -1,0 +1,203 @@
+device_id,method,substrate,etl_1,etl_2,perovskite,htl_1,htl_2,back_electrode,ax_evap_rate_A_per_s,bx2_evap_rate_A_per_s,annealed,anneal_temp_C,anneal_time_min,pressure_1e-6_mbar,thickness_nm,area_cm2,voc_V,jsc_mA_per_cm2,ff_percent,pce_percent,doi
+1,Co-evaporation,FTO,c-TiO2,none,MAPbI3,Spiro-OMeTAD,none,Ag,5.3,1.0,True,100.0,45.0,10.0,330.0,0.076,1.07,21.5,67.0,15.4,10.1038/nature12509
+2,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,0.5,False,,,1.0,285.0,0.09,1.05,16.12,67.0,12.0,10.1038/NPHOTON.2013.341
+3,Co-evaporation,AZO,PCBM,none,MAPbI3,PEDOT: PSS,none,Au,,,False,,,,260.0,0.12,1.04,14.3,47.0,7.0,10.1039/C3EE43619E
+4,Co-evaporation,FTO,PCBM,none,MAPbI3-xClx,NiO,none,Ag,8.5,0.95,True,90.0,60.0,7.0,375.0,0.07,0.79,14.2,65.0,7.26,10.1021/jz500645n
+5,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT: PSS,polyTPD,Au,,0.5,True,25.0,,1.0,210.0,0.09,1.04,15.4,55.0,8.8,10.1002/aenm.201400345
+6,Co-evaporation,ITO,PCBM,none,MAPbI3,PolyTPD,none,Au,,,False,,,,250.0,0.09,1.04,16.7,61.0,10.7,10.1002/aenm.201400345
+7,Co-evaporation,ITO,PCBM,none,MAPbI3,PolyTPD,none,Au,,,False,,,,285.0,0.09,1.04,17.6,62.0,11.4,10.1002/aenm.201400345
+8,Co-evaporation,ITO,PCBM,none,MAPbI3,PolyTPD,none,Au,,,False,,,,340.0,0.09,1.02,19.3,49.0,9.7,10.1002/aenm.201400345
+9,Co-evaporation,ITO,C60,none,MAPbIx−3Clx,Spiro-MeO-TAD,none,Ag,,0.9,False,,,0.1,195.0,0.0644,0.8,14.4,69.0,7.8,10.1063/1.4889843
+10,Co-evaporation,ITO,C60,none,MAPbIx−3Clx,MeO-TPD,none,Ag,,,False,,,0.1,195.0,0.0644,0.86,14.9,69.0,8.7,10.1063/1.4889843
+11,Co-evaporation,ITO,C60,none,MAPbIx−3Clx,Spiro-MeO-TPD,none,Ag,,,False,,,0.1,195.0,0.0644,1.03,16.0,66.0,10.9,10.1063/1.4889843
+12,Co-evaporation,ITO,C60,none,MAPbIx−3Clx,Spiro-TTB,none,Ag,,,False,,,0.1,195.0,0.0644,0.97,16.1,70.0,10.9,10.1063/1.4889843
+13,Co-evaporation,ITO,C60,none,MAPbIx−3Clx,Spiro-TAD,none,Ag,,,False,,,0.1,195.0,0.0644,0.82,12.4,58.0,6.7,10.1063/1.4889843
+14,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,none,Au,,,False,,,1.0,,0.12,1.021,9.12,47.2,4.39,10.1039/c4ee01389a
+15,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,none,Au,,,False,,,1.0,100.0,0.12,1.07,11.36,58.0,7.02,10.1039/c4ee01389a
+16,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,none,Au,,,False,,,1.0,180.0,0.12,1.08,18.38,58.5,11.63,10.1039/c4ee01389a
+17,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,none,Au,,,False,,,1.0,250.0,0.12,1.06,17.97,58.4,11.13,10.1039/c4ee01389a
+18,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,210.0,0.06,1.04,14.7,56.0,8.6,10.1063/1.4890056
+19,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,250.0,0.06,1.04,16.7,61.0,10.6,10.1063/1.4890056
+20,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,285.0,0.06,1.07,18.8,63.0,12.7,10.1063/1.4890056
+21,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,300.0,0.06,1.1,18.1,56.0,11.2,10.1063/1.4890056
+22,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,370.0,0.06,0.97,18.5,52.0,9.3,10.1063/1.4890056
+23,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,390.0,0.06,1.03,18.2,46.0,8.6,10.1063/1.4890056
+24,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,680.0,0.06,0.94,19.5,44.0,8.1,10.1063/1.4890056
+25,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT,polyTPD,Au,,,False,,,1.0,900.0,0.06,0.92,19.8,40.0,7.2,10.1063/1.4890056
+26,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT: PSS,doped-polyTPD,Au,,,False,,,1.0,300.0,0.06,1.03,18.0,51.0,9.6,10.1063/1.4890056
+27,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT: PSS,doped-polyTPD,Au,,,False,,,1.0,900.0,0.06,0.94,19.5,65.0,12.0,10.1063/1.4890056
+28,Co-evaporation,ITO,C60,none,MAPbI3-xClx,BPhen,none,Al,,,True,100.0,60.0,,150.0,0.1,0.82,12.5,60.0,6.1,10.1039/C4TA05819D
+29,Co-evaporation,FTO,TiO2,none,MAPbI3,Spiro-OMeTAD,none,Ag,5.3,1.0,False,,,10.0,370.0,0.2,1.05,21.9,72.0,16.5,10.1038/NPHOTON.2014.284
+30,Co-evaporation,ITO,C60,none,MAPbI3,NPB,none,Al,,0.5,False,,,,320.0,0.04,1.12,18.1,68.0,13.7,10.1016/j.orgel.2014.12.002
+31,Co-evaporation,FTO,PCBM,none,MAPbI3-xClₓ,PEDOT: PSS,none,Ag,,2.0,True,100.0,45.0,,400.0,0.12,0.97,17.3,63.0,10.5,10.1039/c4ra17316c
+32,Co-evaporation,/,C60,none,MAPbI3−xClx,BPhen,none,Al,0.25,0.01,False,,,5.0,,,0.79,14.83,72.0,8.37,10.1016/j.orgel.2015.07.028
+33,Co-evaporation,FTO,TiO2,none,MAPbI3,Spiro-OMeTAD,none,Au,,0.3,True,100.0,45.0,123.0,285.0,0.16,1.1,18.0,70.0,13.26,10.1002/cssc.201500972
+34,Co-evaporation,FTO,C60,none,MAPbI3,CuPc,none,Au,,0.75,False,,,66.66,370.0,0.08,1.04,19.13,77.47,15.41,10.1039/c5ta07829f
+35,Co-evaporation,ITO,C60,none,MAPbI3,CuPc,none,Au,,,False,,,66.66,370.0,,1.01,17.3,41.41,7.26,10.1039/c5ta07829f
+36,Co-evaporation,FTO,C60,none,MAPbI3,Spiro-OMeTAD,none,Au,,0.75,False,,,,320.0,0.08,1.1,18.9,77.7,15.7,10.1016/j.nanoen.2015.11.008
+37,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT: PSS,polyTPD,Ag,,0.5,False,,,,320.0,,1.09,15.68,80.0,13.58,10.1039/c5ta10574a
+38,Co-evaporation,ITO,PCBH,none,MAPbI3,PEDOT: PSS,polyTPD,Ag,,0.5,False,,,,320.0,,1.1,15.92,79.0,13.75,10.1039/c5ta10574a
+39,Co-evaporation,ITO,PCBB,none,MAPbI3,PEDOT: PSS,polyTPD,Ag,,0.5,False,,,,320.0,,1.09,16.02,76.0,13.27,10.1039/c5ta10574a
+40,Co-evaporation,ITO,IPB,none,MAPbI3,PEDOT: PSS,polyTPD,Ag,,0.5,False,,,,320.0,,1.1,16.28,78.0,14.02,10.1039/c5ta10574a
+41,Co-evaporation,ITO,IPH,none,MAPbI3,PEDOT: PSS,polyTPD,Ag,,0.5,False,,,,320.0,,1.11,16.7,79.0,14.64,10.1039/c5ta10574a
+42,Co-evaporation,FTO,c-TiO₂,none,CsPbIBr2,none,none,Au,0.21,0.2,True,250.0,20.0,1.0,190.0,0.159,0.96,8.7,56.0,4.7,10.1002/aenm.201502202
+43,Co-evaporation,ITO,C60,none,MAPbI3,NPB,none,Al,,0.5,False,,,67.83,320.0,0.04,1.05,19.73,69.0,14.5,10.1039/c6ta00168h
+44,Co-evaporation,ITO,PCBM,none,MAPbI3,PEDOT: PSS,polyTPD,Ag,,0.5,False,,,1.0,500.0,,1.109,19.9,68.7,15.1,10.1039/c6ee00462h
+45,Co-evaporation,ITO,C60,none,MAPbI3,PEDOT: PSS,polyTPD,Ag,,,False,,,1.0,500.0,,1.11,20.5,64.6,14.7,10.1039/c6ee00462h
+46,Co-evaporation,ITO,C60,none,MASnI3,PSS,none,Ag,,1.0,False,,,106.0,200.0,0.04,0.49,12.1,36.6,1.7,10.1039/c6ra19476a
+47,Co-evaporation,ITO,C60,C60: PhIm,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,,,False,,,1.0,500.0,0.01,1.08,20.02,73.3,15.4,10.1039/c6ee02100j
+48,Co-evaporation,ITO,C60,C60: PhIm,MAPbI3,TaTm,TaTm: F6-TCNNQ,Au,,,False,,,1.0,500.0,0.01,1.12,20.28,83.0,20.3,10.1039/c6ee02100j
+49,Co-evaporation,ITO,TiOx,none,CsPbI3,P3HT,none,Au,3.0,3.0,False,,,6.67,300.0,0.45,1.06,13.9,71.6,10.5,10.1021/acs.jpclett.6b02594
+50,Co-evaporation,ITO,C60: PhIm,none,MAPbI3,TaTm: F6-TCNNQ,none,Au,,,False,,,1.0,500.0,0.06,1.06,20.64,78.8,17.3,10.1002/aenm.201602121
+51,Co-evaporation,FTO,TiO2,none,MAPbI3,Spiro-OMeTAD,none,Ag,0.4,0.4,False,,,1.0,300.0,0.0919,1.04,20.2,75.0,15.8,10.1002/aelm.201600470
+52,Co-evaporation,FTO,C60,none,MAPbI3,Spiro-OMeTAD,none,Ag,0.4,0.4,False,,,1.0,300.0,0.0919,1.07,21.3,68.0,15.4,10.1002/aelm.201600470
+53,Co-evaporation,FTO,PCBM,none,MAPbI3,Spiro-OMeTAD,none,Ag,0.4,0.4,False,,,1.0,300.0,0.0919,1.1,20.6,61.0,13.6,10.1002/aelm.201600470
+54,Co-evaporation,ITO,C60,none,MAPbI3-xClx,Spiro-TTB,none,Ag,1.3,0.65,False,,,1.0,380.0,0.064,1.0,17.6,67.0,11.3,10.1002/ente.201700002
+55,Co-evaporation,ITO,C60,none,CsPbI3,TAPC: MoO3,TAPC,Ag,0.875,0.91,True,325.0,1.0,2.67,300.0,0.051,0.98,17.3,56.0,9.4,10.1002/adma.201605290
+56,Co-evaporation,ITO,C60,none,CsPbI2Br,TAPC: MoO3,TAPC,Ag,0.5,0.78,True,260.0,,2.67,400.0,0.051,1.13,15.2,68.0,11.8,10.1002/adma.201605290
+57,Co-evaporation,ITO,PCBM,none,CsPbBr3,PEDOT: PSS,none,Ag,5.0,5.0,True,130.0,15.0,6.67,300.0,0.45,0.94,5.9,70.0,3.9,10.1016/j.solmat.2017.06.059
+58,Co-evaporation,FTO,TiO₂,none,CsPbI3,P3HT,none,Ag,0.3,0.5,True,350.0,1.0,4.0,200.0,0.04,0.79,12.06,72.0,6.79,10.1021/acsomega.7b00814
+59,Co-evaporation,FTO,TiO₂,none,CsPbI2Br,P3HT,none,Au,0.14,0.22,True,300.0,10.0,1.0,230.0,0.159,1.04,11.5,67.0,7.7,10.1021/acs.jpcc.7b06268
+60,Co-evaporation,FTO,C60,none,FAPbI3,Spiro-OMeTAD,none,Ag,,,True,170.0,1.0,1.0,300.0,0.0919,1.01,22.1,69.4,15.8,10.1021/acsenergylett.7b00967
+61,Co-evaporation,ITO,C60,C60: PhIm,MAPbI3,F6-TCNNQ,PhIm,Au,,,True,90.0,15.0,1.0,450.0,,1.1,19.6,81.3,17.5,10.1021/acsenergylett.7b01217
+62,Co-evaporation,ITO,C60,C60: PhIm,MAPb(Br0.2I0.8)3,F6-TCNNQ,PhIm,Au,,,True,90.0,15.0,1.0,450.0,,1.12,17.3,82.3,15.9,10.1021/acsenergylett.7b01217
+63,Co-evaporation,ITO,C60,C60: PhIm,MAPb(Br0.5I0.5)3,F6-TCNNQ,PhIm,Au,,,True,90.0,15.0,1.0,450.0,,1.21,11.4,76.9,10.6,10.1021/acsenergylett.7b01217
+64,Co-evaporation,ITO,TiO₂,none,MAPbI3,TaTm,TaTm: F6-TCNNQ,Au,,,False,,,1.0,970.0,0.0625,1.16,21.91,82.09,20.83,10.1021/acs.jpclett.7b03361
+65,Co-evaporation,ITO,C60,C60: PhIm,Cs0.5FA0.5Pb(I0.83Br0.17)3,TaTm: F6-TCNNQ,none,Au,0.68,1.0,False,,,40.0,310.0,,0.92,18.7,56.0,9.7,10.1002/aenm.201703506
+66,Co-evaporation,ITO,C60,C60: PhIm,Cs0.5FA0.4MA0.1Pb(I0.83Br0.17)3,TaTm: F6-TCNNQ,none,Au,,,False,,,40.0,340.0,,1.14,16.9,81.0,15.6,10.1002/aenm.201703506
+67,Co-evaporation,ITO,TiO₂,C₆₀,MAPbI3,TaTm,MoO3,Au,,,False,,,1.0,500.0,0.0653,1.1,19.7,77.1,16.7,10.1021/acsenergylett.8b00193
+68,Co-evaporation,ITO,ZnO,none,CsPbBr3,spiro-OMeTAD,none,Au,5.0,5.0,True,180.0,15.0,66.5,450.0,0.1,1.44,7.01,77.11,7.78,10.1002/adma.201800855
+69,Co-evaporation,ITO,C60,C60: PhIm,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,0.8,0.5,False,,,1.0,600.0,,1.06,20.1,71.1,15.1,10.1021/acs.jpclett.8b00964
+70,Co-evaporation,ITO,C60,C60: PhIm,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,0.8,0.4,False,,,1.0,600.0,,1.03,18.3,72.0,13.53,10.1021/acs.jpclett.8b00964
+71,Co-evaporation,ITO,C60,C60: PhIm,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,0.8,1.2,False,,,1.0,600.0,,1.07,6.4,54.4,3.8,10.1021/acs.jpclett.8b00964
+72,Co-evaporation,ITO,C60: PhIm,none,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,,,False,,,1.0,500.0,0.01,1.07,19.6,75.0,15.7,10.1039/c8se00218e
+73,Co-evaporation,ITO,C60: PhIm,none,MAPbI3,TaTm,none,Ag,,,False,,,1.0,500.0,0.01,1.03,18.8,27.9,5.4,10.1039/c8se00218e
+74,Co-evaporation,ITO,C60: PhIm,none,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,,,False,,,1.0,500.0,0.01,1.06,20.7,79.1,17.4,10.1039/c8se00218e
+75,Co-evaporation,ITO,C60,none,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,,,False,,,1.0,500.0,0.01,1.06,19.2,80.5,16.4,10.1039/c8se00218e
+76,Co-evaporation,ITO,C60,none,MAPbI3,TaTm,TaTm: F6-TCNNQ,Ag,,,False,,,1.0,500.0,0.01,1.07,20.6,80.7,17.7,10.1039/c8se00218e
+77,Co-evaporation,FTO,TiO₂,PCBM,MAPbI3,Spiro-OMeTAD,none,Au,0.5,,True,100.0,30.0,10.0,380.0,0.16,1.01,21.3,75.0,17.1,10.1021/acsami.8b07999
+78,Co-evaporation,FTO,TiO₂,none,MAPbI3,Spiro-OMeTAD,none,Au,0.5,,True,100.0,30.0,10.0,380.0,0.16,0.97,9.7,63.0,5.9,10.1021/acsami.8b07999
+79,Co-evaporation,FTO,C60,none,MAPbI3,spiro-OMeTAD,none,Ag,,,True,100.0,60.0,1.0,,0.0919,1.07,22.3,68.0,15.7,10.1039/c8me00031j
+80,Co-evaporation,FTO,PTCBI,none,MAPbI3,Spiro-OMeTAD,none,Ag,,,True,100.0,60.0,1.0,,0.0919,1.04,22.2,61.0,13.7,10.1039/c8me00031j
+81,Co-evaporation,FTO,(RhCp*Cp)2/PTCBI,none,MAPbI3,Spiro-OMeTAD,none,Ag,,,True,100.0,60.0,1.0,,0.0919,1.07,20.1,67.0,14.6,10.1039/c8me00031j
+82,Co-evaporation,ITO,C60,none,MAPbI3−xClx,TPTPA,MoOx,Al,,,True,85.0,120.0,0.67,250.0,0.2,0.93,17.6,74.0,12.1,10.7567/JJAP.57.102303
+83,Co-evaporation,ITO,TiO2,C60,MAPbI₃,TaTm,TaTm: F6-TCNNQ,Au,,,False,,,1.0,95.0,0.04,1.19,12.53,81.54,12.16,10.1039/c8ee01936c
+84,Co-evaporation,ITO,C60: PhIm,C60,MAPbI₃,TaTm,TaTm: F6-TCNNQ,Au,,,False,,,1.0,420.0,0.04,1.13,18.66,83.31,17.55,10.1039/c8ee01936c
+85,Co-evaporation,FTO,TiO2,none,CsPbI2Br,Spiro-OMeTAD,none,Au,0.88,1.24,True,300.0,1.0,,400.0,0.09,1.1,10.9,49.0,5.7,10.1007/s13391-018-0095-1
+86,Co-evaporation,ITO,C60,none,MAPbI₃,PMA,none,Ag,,,True,150.0,10.0,,500.0,,0.84,13.9,55.4,6.5,10.1039/c8dt03680b
+87,Co-evaporation,ITO,C60,none,MAPbI₃,PMA,TaTm,Ag,,,False,,,,,,1.05,20.9,60.6,13.3,10.1039/c8dt03680b
+88,Co-evaporation,ITO,PCBM,ICBA,MAPbBr3,NiO,none,Ag,0.2,0.2,False,,,0.1,93.0,0.042,1.54,5.38,76.0,6.03,10.1039/c8ee02575d
+89,Co-evaporation,ITO,PCBM,ICBA,MAPbIBr2,NiO,none,Ag,0.1,0.2,False,,,0.1,122.0,0.042,1.45,5.43,77.0,6.07,10.1039/c8ee02575d
+90,Co-evaporation,ITO,PCBM,ICBA,MAPbI2Br,NiO,none,Ag,0.1,0.2,False,,,0.1,160.0,0.042,1.25,5.53,78.0,5.43,10.1039/c8ee02575d
+91,Co-evaporation,ITO,ICBA,PCBM,MAPbI3,NiO,none,Ag,0.2,0.2,False,,,0.1,340.0,0.042,1.15,5.42,77.0,4.81,10.1039/c8ee02575d
+92,Co-evaporation,ITO,C60,none,MAPbI3,m-MTDATA,none,Ag,,,False,,,1.0,600.0,,1.01,18.9,75.0,14.4,10.1039/c8tc05372c
+93,Co-evaporation,ITO,C60,none,MAPbI3,TaTm,none,Ag,,,False,,,1.0,600.0,,1.06,20.1,76.0,16.3,10.1039/c8tc05372c
+94,Co-evaporation,ITO,C60,none,MAPbI3,TcTa,none,Ag,,,False,,,1.0,600.0,,1.0,18.9,64.0,12.2,10.1039/c8tc05372c
+95,Co-evaporation,ITO,C60,none,MAPbI3,NiOx,none,Au,,0.3,True,100.0,60.0,15.0,,0.105,1.06,20.7,69.0,15.4,10.1002/aenm.201802995
+96,Co-evaporation,FTO,PCBM,none,MAPbI₃,PTAA,none,Al,,0.75,True,100.0,60.0,76.66,350.0,,1.03,22.0,77.0,17.4,10.1007/s10854-019-00842-y
+97,Co-evaporation,FTO,C60,none,MAPbI3,Spiro-OMeTAD,none,Ag,,1.1,False,,,,400.0,0.1,1.03,18.75,75.25,14.63,10.1088/1361-6463/ab070d
+98,Co-evaporation,FTO,C60,none,FAPbI1.5Br1.5,spiro-OMeTAD,none,Ag,1.2,0.4,True,150.0,20.0,1.0,250.0,0.09,1.08,19.9,68.0,14.61,10.1016/j.solmat.2019.02.014
+99,Co-evaporation,ITO,C60,none,MAPbI3,"TPA-2,7-FLTPA-TPA",none,Ag,,0.1,False,,,1.0,,0.04,1.05,20.82,78.0,17.1,10.1039/c9ta01681c
+100,Co-evaporation,ITO,C60,none,MAPbI3,"TPA-3,6-FLTPA-TPA",none,Ag,,0.1,False,,,1.0,,,1.05,19.85,67.0,13.9,10.1039/c9ta01681c
+101,Co-evaporation,ITO,C60,none,MAPbI3,TaTm,none,Ag,,0.1,False,,,1.0,,,1.04,20.42,75.0,15.9,10.1039/c9ta01681c
+102,Co-evaporation,ITO,C60,none,CsPbI3,PTAA,none,Cu,,0.0748,False,,,,500.0,0.16,0.96,17.8,73.0,12.5,10.1002/aenm.201900555
+103,Co-evaporation,ITO,C60: PhIm,none,MAPbI3,F6-TCNNQ,TaTm,Au,1.0,0.5,False,,,,,,0.88,18.3,80.0,12.8,10.1039/c9ta04367e
+104,Co-evaporation,ITO,C60,none,MAPbI3,MoO3,TaTm,Ag,,,False,,,1.0,590.0,0.0651,1.08,21.7,82.5,19.3,10.1021/acs.chemmater.9b01396
+105,Co-evaporation,ITO,C60,none,MAPbI3,NiOx,none,Au,,0.3,False,,,18.0,250.0,0.105,1.03,20.7,79.0,16.8,10.1109/JPHOTOV.2019.2920727
+106,Co-evaporation,FTO,C60,none,MAPbI3,Spiro-OMeTAD,none,Ag,,,False,,,50.0,830.0,,,,,15.7,10.1021/acsami.9b07619
+107,Co-evaporation,ITO,C60,none,CsPbI₂Br,TAPC,TAPC: MoO₃,Ag,0.59,0.92,True,260.0,1.0,0.13,400.0,0.051,1.13,15.6,74.0,13.0,10.1002/adfm.201905163
+108,Co-evaporation,ITO,TiO₂,none,MAPbI3,TaTm: F6-TCNNQ,none,Au,1.0,0.5,False,,,1.0,590.0,0.0653,1.16,20.8,81.2,19.7,10.1002/adma.201902692
+109,Co-evaporation,ITO,none,none,MAPbI₃,MoO3,none,Ag,1.0,0.6,True,100.0,10.0,1.0,560.0,0.065,1.13,20.3,75.5,17.3,10.1002/ente.201900734
+110,Co-evaporation,ITO,C60,none,MAPbI3–xClx,TaTm,none,Ag,,0.6,True,100.0,5.0,1.0,500.0,,1.12,19.0,73.0,16.1,10.1002/ente.201900784
+111,Co-evaporation,ITO,C60,none,MAPbI₃,MeO-2PACz,none,Cu,3.5,1.4,True,100.0,45.0,1.0,,0.16,1.15,22.6,75.4,19.6,10.1039/c9ee02268f
+112,Co-evaporation,FTO,C60,none,MAPbI3,CuPc,F4-TCNQ,Au,,1.1,True,100.0,15.0,45.0,400.0,0.1,0.95,19.59,70.71,13.03,10.1088/1361-6528/ab4f2a
+113,Co-evaporation,FTO,C60:(RuCp*mes)2,none,MAPbI3,CuPc,F4-TCNQ,Au,,1.1,False,,,1.0,500.0,0.0653,1.06,20.6,81.0,17.7,10.1039/c9ta09838k
+114,Co-evaporation,FTO,none,none,MAPbI3,CuPc,F4-TCNQ,Au,,1.1,False,,,1.0,500.0,0.0653,0.82,13.6,23.0,2.6,10.1039/c9ta09838k
+115,Co-evaporation,ITO,PCBM,none,MAPbI₃,PTTh,none,Au,,,True,100.0,30.0,1.0,300.0,0.25,0.96,13.7,45.0,5.9,10.1021/acsami.9b20981
+116,Co-evaporation,ITO,none,none,MAPbI₃,TaTm,none,Au,,,True,100.0,30.0,1.0,300.0,0.25,0.97,18.2,46.0,8.1,10.1021/acsami.9b20981
+117,Co-evaporation,ITO,C60,none,MAPbI₃,TaTm,none,Ag,1.0,0.6,False,,,1.0,600.0,0.05,1.12,19.5,80.0,18.0,10.3389/fchem.2019.00936
+118,Co-evaporation,FTO,C60,none,MAPbI3,Spiro-OMeTAD,none,Au,0.4,0.4,False,,,1.0,,0.0919,,,,19.2,10.1002/aenm.201903653
+119,Co-evaporation,ITO,C60,none,MAPbI3,TaTm,none,Ag,1.0,0.6,False,,,1.0,650.0,0.0651,1.13,20.5,77.8,18.1,10.1039/D0RA00214C
+120,Co-evaporation,FTO,c-TiO₂,none,CsPbBr₃,none,none,C,0.5,0.8,True,300.0,20.0,10.0,300.0,0.09,1.36,7.16,72.97,7.09,10.1039/d0ra00288g
+121,Co-evaporation,ITO,C60,none,Cs0.1FAxPbI2+xBr0.1,Spiro-TTB: F6-TCNNQ,Spiro-TTB,Ag,1.55,0.83,True,100.0,10.0,1.0,400.0,0.0644,1.07,19.5,79.7,16.6,10.1039/D0TC01550D
+122,Sequential evaporation,ITO,C60,none,MAPbI3,Spiro-TTB: F6-TCNNQ,Spiro-TTB,Ag,,,True,100.0,30.0,6650.0,350.0,0.09,0.8,13.6,50.0,5.4,10.1039/C4RA03820G
+123,Sequential evaporation,FTO,TiO₂,none,Cs0.15FA0.85PbI3,NPB,MoO3,Au,,,True,60.0,30.0,3.5,560.0,0.09,1.07,23.35,75.4,18.89,10.1039/D1EE00634G
+124,Sequential evaporation,ITO,ZnO,none,CsPbBr3,Spiro-OMeTAD,none,Au,,,True,150.0,5.0,,400.0,0.01,1.3,5.46,70.44,5.0,10.1021/acsami.1c01674
+125,Sequential evaporation,FTO,TiO2,none,CsPbBr3,P3HT,none,Au,,,True,450.0,20.0,,650.0,0.106,1.64,6.72,71.0,7.9,10.1016/j.jallcom.2022.163725
+126,Sequential evaporation,FTO,SnO2,none,CsPbBr3,none,none,C,4.0,4.0,True,300.0,5.0,,560.0,0.1475,1.55,7.95,82.0,10.09,10.1021/acsaem.2c00506
+127,Sequential evaporation,FTO,SnO2,none,Cs0.05FA0.95PbI3,Spiro-OMeTAD,none,Au,,,True,170.0,15.0,,,0.1,1.15,25.92,81.78,24.42,10.1126/sciadv.abo7422
+128,Sequential evaporation,FTO,TiO2,none,CsPbI2Br,CuSCN,none,Au,0.8,3.0,True,300.0,20.0,1.0,420.0,,1.05,12.3,76.0,9.96,10.1021/acsaem.2c01155
+129,Sequential evaporation,ITO,SnO2,none,FAPbI3,spiro-OMeTAD,none,Au,,1.5,True,150.0,15.0,5.0,,0.1,1.07,24.9,75.4,20.19,10.1002/adfm.202208392
+130,Sequential evaporation,ITO,SnO2,none,FAPbI3,spiro-OMeTAD,none,Au,,1.5,True,150.0,15.0,5.0,,1.0,1.06,24.13,73.6,18.91,10.1002/adfm.202208392
+131,Sequential evaporation,FTO,SnO2,none,FA0.9Cs0.1PbI2.454Br0.399Cl0.147,Spiro-OMeTAD,none,Au,,,True,170.0,30.0,6.0,490.0,0.1,1.16,25.52,82.2,24.36,10.1002/adfm.202211232
+132,Sequential evaporation,FTO,SnO2,none,FA0.9Cs0.1PbI2.454Br0.399Cl0.147,spiro-OMeTAD,none,Au,,,True,170.0,30.0,6.0,490.0,1.0,1.11,25.92,81.04,23.3,10.1002/adfm.202211232
+133,Sequential evaporation,ITO,SnO2,none,FAPbI3,spiro-OMeTAD,none,Au,,,True,160.0,20.0,1.0,400.0,0.1,1.14,24.36,77.3,21.4,10.1002/smll.202307960
+134,Sequential evaporation,ITO,SnO2,none,CsFAPbI3,spiro-OMeTAD,none,Au,,,True,160.0,20.0,1.0,400.0,0.1,1.09,25.31,79.7,22.0,10.1002/smll.202307960
+135,Sequential evaporation,FTO,SnO2,none,Cs0.05FA0.95PbI3,T2,none,Au,1.0,3.0,True,150.0,15.0,,350.0,0.1,1.18,26.47,84.94,26.21,10.1016/j.joule.2024.02.019
+136,Sequential evaporation,ITO,C60,none,CsPbI2Br,PTAA,none,Ag,2.0,5.0,True,300.0,2.0,4.0,400.0,0.135,1.2,12.78,69.32,13.41,10.1021/acsnano.4c03079
+137,Evaporation-gas,FTO,C60,none,Cs0.14FA0.86Pb(BrxI1-x)3,NiOx,none,Ag,0.4,4.0,False,,,,,0.147,1.04,21.97,77.0,17.96,10.1039/D2RA01360F
+138,Evaporation-gas,ITO,SnO2,none,MAPbInI3,spiro-OMeTAD,none,Au,,0.5,False,,,0.1,500.0,0.16,1.17,23.2,78.0,21.2,10.1002/solr.202200106
+139,Evaporation-gas,FTO,TiO2,none,CsxFA1−xPbI3−yBry,Spiro-OMeTAD,none,Au,0.3,4.0,True,170.0,10.0,0.08,,3.0,1.0,21.94,78.24,17.1,10.1021/acsomega.3c00318
+140,Evaporation-gas,FTO,SnOx,none,CsxFA1–xPbI3,Spiro-OMeTAD,none,Au,0.4,4.0,True,150.0,10.0,8.0,577.5,0.147,1.11,23.64,79.0,20.79,10.1002/solr.202300062
+141,Evaporation-gas,FTO,SnOx,none,Cs0.24FA0.76PbI3,Spiro-OMeTAD,none,Au,0.4,4.0,True,160.0,,,,0.147,1.1,24.17,80.0,21.27,10.1021/acsaem.3c00676
+142,Evaporation-gas,FTO,SnO2,none,CsxFA1-xPbI3-yBry,spiro-OMeTAD,none,Au,0.4,4.0,False,,,,577.5,0.16,1.14,23.2,83.0,21.9,10.1002/adma.202304625
+143,Evaporation-gas,FTO,SnOx,none,CsxFA(1-x)PbI3,Spiro-OMeTAD,none,Au,0.4,4.0,True,170.0,15.0,8.0,,0.1475,1.14,23.82,81.0,22.06,10.1039/d3ta04666d
+144,Evaporation-gas,FTO,SnO2,none,FAPbI3,Spiro-OMeTAD,none,Au,,3.5,False,,,8.0,350.0,0.148,1.16,24.0,79.2,22.11,10.1002/adfm.202313435
+145,Evaporation-gas,FTO,SnO2,none,FAPbI3,Spiro-OMeTAD,none,Au,,3.5,False,,,8.0,350.0,1.0,1.12,23.27,78.7,20.6,10.1002/adfm.202313435
+146,Evaporation-gas,ITO,SnOx,C60,FA0.9Cs0.1PbI3-XClX,TaTm,TaTm: F6TCNNQ,Au,,,False,,,,210.0,0.05,1.03,24.06,75.3,18.7,10.1021/acsenergylett.3c02794
+147,Evaporation-gas,FTO,SnO2,none,Cs0.2FA0.8PbI3-xBrx,Spiro-OMeTAD,none,Au,,,False,,,0.8,495.0,0.16,1.18,24.39,79.0,22.7,10.1002/adma.202401416
+148,Evaporation-gas,FTO,SnO2,none,CsxFA1−xPbI3−yBry,spiro-OMeTAD,none,Au,0.4,4.0,False,,,,600.0,0.1475,1.09,23.26,83.0,21.09,10.1039/d4se00320a
+149,Evaporation-gas,FTO,SnOx,none,Cs0.14FA0.86PbI3-xBrx,Spiro-OMeTAD,none,Au,0.4,4.0,True,170.0,15.0,0.8,557.5,0.1475,1.15,23.46,79.0,21.29,10.1021/acsaem.4c00080
+150,Evaporation-gas,FTO,C60,none,CsxFA1-xPbIyBr3-y,MeO-2PACz,none,Ag,0.4,4.0,False,,,8.0,,0.1475,1.13,23.76,80.0,21.53,10.1002/smtd.202401339
+151,Evaporation-gas,FTO,SnO2,none,Cs0.16FA0.84PbI2.84Br0.16,spiro-OMeTAD,none,Au,0.4,4.0,True,160.0,5.0,,600.0,1.0,1.17,23.2,81.0,22.1,10.1002/adma.202412021
+152,Evaporation-gas,FTO,SnO2,none,Cs0.12FA0.88PbI3,Spiro-OMeTAD,none,Au,0.4,4.0,True,170.0,60.0,,300.0,0.148,1.12,24.58,78.0,21.54,10.1016/j.cej.2024.156259
+153,Single-source evaporation,/,PCBM,none,MAPbI3,PEDOT: PSS,none,Ag,,,True,140.0,20.0,,500.0,100.0,0.89,12.8,67.79,7.73,10.3390/coatings8080256
+154,Single-source evaporation,FTO,PCBM,none,FAPbI3,spiro-OMeTAD,none,Au,,,False,,,50.0,,36.0,1.08,17.19,67.6,12.55,10.1007/s10854-019-01155-w
+155,Single-source evaporation,ITO,PCBM,none,MAPbI3,PEDOT: PSS,none,Ag,,,True,150.0,20.0,15.0,,0.1,0.94,19.97,53.0,9.92,10.3390/ma12081237
+156,Single-source evaporation,FTO,c-TiO2,none,CsPbBr3,Spiro-OMeTAD,none,Au,,,False,,,,650.0,0.09,1.37,7.79,81.0,8.65,10.1016/j.jallcom.2019.152903
+157,Single-source evaporation,ITO,SnO2,none,MA0.55FA0.45PbI3,Spiro-OMeTAD,none,Au,,,False,,,,450.0,0.01,1.0,20.0,70.0,14.0,10.1002/adfm.202300588
+158,Single-source evaporation,ITO,SnO2,none,CsPb(I0.83Br0.17)3,Spiro-OMeTAD,none,Au,,,True,330.0,1.0,15.0,350.0,0.06,1.17,16.8,76.0,14.9,10.1039/d3ta05881f
+159,Single-source evaporation,ITO,C60,none,MA1-xFAxPbI3(Cl)y,2PACz,none,Ag,1.0,,True,100.0,10.0,,400.0,0.0633,1.16,21.6,79.4,19.7,10.1016/j.joule.2024.09.001
+160,Evaporation-solution,FTO,c-SnO2,none,MAPbIxBr3-x,Spiro-OMeTAD,none,Au,,5.0,True,110.0,60.0,,350.0,0.07,1.07,22.5,75.6,18.2,10.1186/s11671-020-03359-0
+161,Evaporation-solution,ITO,C60,none,MAPb(I1-x-yBrx Cly),TaTm,MoOx,Ag,,2.5,True,100.0,45.0,6.65,350.0,0.06,1.08,22.1,79.6,19.1,10.1021/acsaem.0c00686
+162,Evaporation-solution,ITO,PCBM,none,MAPbI3,PEDOT: PSS,none,Ag,,0.1,True,100.0,20.0,,110.0,,0.85,14.3,77.73,9.44,10.1007/s13391-020-00250-z
+163,Evaporation-solution,IOH,SnO2,none,Cs0.05(FA0.83MA0.17)0.95Pb(I0.83Br0.17)3,Spiro-OMeTAD,none,Au,1.0,7.0,True,150.0,15.0,6.0,560.0,0.1,1.16,23.31,72.0,18.7,10.1039/d1ta07579a
+164,Evaporation-solution,FTO,SnO2,none,FA0.995MA0.005Pb(I0.995Br0.005)3,spiro-OMeTAD,none,Au,,0.5,True,150.0,15.0,1.0,600.0,0.0784,1.2,24.9,84.3,24.3,10.1039/d1ee02897a
+165,Evaporation-solution,FTO,p-SnO2,PCBM,MAPbI3,Spiro-OMeTAD,none,Au,,,True,100.0,30.0,10.6,750.0,0.086,1.05,20.0,74.0,16.0,10.1039/D1SE01692J
+166,Evaporation-solution,FTO,p-SnO2,PCBM,MAPb(Br0.18I0.82)3,Spiro-OMeTAD,none,Au,,,True,100.0,30.0,10.6,750.0,0.086,1.08,17.0,74.0,14.0,10.1039/D1SE01692J
+167,Evaporation-solution,FTO,SnO2,none,FAPbI3,Spiro-OMeTAD,none,Au,0.1,4.0,True,150.0,30.0,50.0,380.0,0.1,1.17,24.57,79.85,22.88,10.1002/adma.202205027
+168,Evaporation-solution,FTO,SnO2,none,(FA)0.975(Cs)0.025PbI3,Spiro-OMeTAD,none,Au,0.1,4.0,True,150.0,30.0,50.0,380.0,0.1,1.16,24.58,80.83,23.09,10.1002/adma.202205027
+169,Evaporation-solution,FTO,SnO2,none,(FA)0.95(Cs)0.05PbI3,Spiro-OMeTAD,none,Au,0.1,4.0,True,150.0,30.0,50.0,380.0,0.1,1.2,24.23,83.11,24.17,10.1002/adma.202205027
+170,Evaporation-solution,FTO,SnO2,none,(FA)0.9(Cs)0.1PbI3,Spiro-OMeTAD,none,Au,0.1,4.0,True,150.0,30.0,50.0,380.0,0.1,1.17,24.39,82.21,23.51,10.1002/adma.202205027
+171,Evaporation-solution,ITO,SnO2,none,(FAPbI3)0.91(MAPbBr3)0.09,Spiro-OMeTAD,none,Au,,1.0,True,150.0,15.0,5.0,200.0,0.1,1.1,24.06,74.59,19.8,10.1016/j.jallcom.2023.170255
+172,Evaporation-solution,ITO,C60,none,Cs0.05MA0.28FA0.67Pb(Br0.03Cl0.06I0.91)3,2PACz,none,Ag,,1.0,True,150.0,15.0,,,0.105,1.1,22.49,80.0,18.2,10.1002/solr.202400165
+173,Evaporation-solution,FTO,C60,none,CsₓFAₓMAₓPbI₃,NiOx,none,Cu,,,True,150.0,20.0,,,61.56,12.05,2.11,80.87,20.56,10.1007/s40820024014082
+174,Evaporation-solution,ITO,C60,none,FAMAPbI–BrCl,MeO-2PACz,none,Ag,,5.0,True,150.0,15.0,5.0,,0.1,1.18,25.33,82.03,24.43,10.1039/d4ee02718c
+175,Evaporation-solution,ITO,C60,none,FAPbI-BrCl,MeO-2PACz,none,Ag,,5.0,True,150.0,15.0,5.0,,0.1,1.1,24.26,76.6,20.37,10.1039/d4ee02718c
+176,Evaporation-solution,ITO,C60,none,FAMAPbI,MeO-2PACz,none,Ag,,5.0,True,150.0,15.0,5.0,,0.1,0.78,16.9,54.64,8.82,10.1039/d4ee02718c
+177,Evaporation-solution,ITO,C60,none,FAMAPbI-Cl,MeO-2PACz,none,Ag,,5.0,True,150.0,15.0,5.0,,0.1,1.1,23.77,75.0,19.67,10.1039/d4ee02718c
+178,Evaporation-solution,ITO,C60,none,MAPbI3,spiro-OMeTAD,none,Au,,20.0,True,150.0,10.0,5.0,,0.16,1.01,18.1,70.0,12.6,10.1038/s41598-017-18970-y
+179,Evaporation-solution,ITO,C60,none,MAPbI3,spiro-OMeTAD,none,Au,,20.0,True,150.0,10.0,5.0,,1.2,1.01,17.6,60.0,11.6,10.1038/s41598-017-18970-y
+180,Evaporation-solution,ITO,C60,none,MAPbI3,spiro-OMeTAD,none,Au,,20.0,True,150.0,10.0,5.0,,16.0,4.9,3.3,50.0,7.8,10.1038/s41598-017-18970-y
+181,Evaporation-solution,ITO,PCBM,none,MAPbI3,PTAA,none,AZO/MgF2,,1.25,True,100.0,10.0,0.05,520.0,0.273,1.12,19.9,75.7,16.8,10.1002/advs.201700675
+182,Evaporation-solution,ITO,C60,none,MAPbI3,Vox,CuPc,Ag,,2.0,True,60.0,5.0,10.0,200.0,0.0706,1.0,21.68,73.8,15.98,10.1039/c8cc03672a
+183,Evaporation-solution,ITO,C60,none,"CsxFA1−xPb(I,Br)3",spiro-TTB,none,Ag,0.1,1.0,True,150.0,30.0,5.0,440.0,1.42,1.79,19.53,73.1,25.52,10.1038/s41563-018-0115-4
+184,Evaporation-solution,ITO,C60,none,MAPbI3,Spiro-OMeTAD,none,Au,,20.0,True,150.0,10.0,,,0.16,0.98,19.1,74.0,13.87,10.1021/acsaem.8b00803
+185,Evaporation-solution,FTO,TiO2,none,MAPbI3,Spiro-OMeTAD,none,Au,,2.0,True,120.0,25.0,3.99,,0.1,1.09,20.3,72.0,15.93,10.1021/acs.jpcc.8b08075
+186,Evaporation-solution,FTO,TiO2,none,MAPbI3,Spiro-OMeTAD,none,Au,,2.0,True,120.0,25.0,3.99,,0.1,0.98,19.7,55.0,10.62,10.1021/acs.jpcc.8b08075
+187,Evaporation-solution,FTO,TiO2,none,MAPbI3,CuI,none,Au,,,False,,,,,,0.71,16.47,39.0,4.56,10.1016/j.scib.2018.11.004
+188,Evaporation-solution,flexible foil,C60,none,MAPbI3,Spiro-OMeTAD,none,Au,,1.4,True,100.0,30.0,0.04,120.0,0.15,1.07,19.7,74.0,15.8,10.1038/s41427-018-0099-1
+189,Evaporation-solution,FTO,TiO2,none,MAPbI3,Spiro-OMeTAD,none,Au,,0.5,True,100.0,90.0,1.0,,0.16,1.09,22.7,69.9,17.3,10.1021/acsami.8b16963
+190,Evaporation-solution,FTO,TiO2,none,MAPbI3-xClx,Spiro-OMeTAD,none,Au,,,True,100.0,120.0,,400.0,,1.05,23.62,76.8,19.1,10.1021/acsami.9b05101
+191,Evaporation-solution,ITO,PCBM,none,"(FA,MA)Pb(I,Br)₃",PTAA,none,ZnO,,1.25,False,,,0.05,,0.25,1.02,19.3,69.8,13.8,10.1039/c9ee02043h
+192,Solution-evaporation,ITO,SnO2,none,Cs0.05FA0.5MA0.45PbI3,Spiro-OMeTAD,none,Au,,,False,,,1.0,680.0,0.09,1.12,22.73,74.0,18.81,10.1002/aenm.202300153
+193,Solution-evaporation,ITO,SnO2,none,CsxFA1-xPbX3,spiro-OMeTAD,MoO3,Ag,4.5,,False,,,100.0,350.0,0.1,1.16,25.3,82.11,24.1,10.1016/j.joule.2022.05.002
+194,Solution-evaporation,FTO,c-TiO2,none,CsPbIBr2,CuPc,none,C,2.0,,True,280.0,10.0,9.0,,0.071,1.29,10.4,65.3,8.76,10.1016/j.electacta.2019.135266
+195,Solution-evaporation,FTO,c-TiO2,m-TiO2,CsPbBr3,MnS,none,C,,,False,,,,,,1.52,8.28,83.0,10.45,10.1021/acsami.9b06356
+196,Solution-evaporation,ITO,SnO2,none,CsPbI₂Br,Spiro-OMeTAD,none,Au,,,False,,,,,0.09,1.27,16.72,77.18,16.37,10.1002/solr.201900254
+197,Solution-evaporation,FTO,c-TiO2,m-TiO2,MAPb(I1-xBrₓ)₃,spiro-OMeTAD,none,Au,,,True,100.0,10.0,,,0.07,1.04,21.97,67.6,15.4,10.1021/acsami.9b06673
+198,Solution-evaporation,FTO,c-TiO2,none,MAPbI3,spiro-OMeTAD,none,Au,0.31,0.24,False,,,6.4,150.0,0.1,1.02,21.31,68.9,16.4,10.1002/advs.201802046
+199,Solution-evaporation,FTO,TiO2,none,"MAPb(I, Cl)3",spiro-OMeTAD,none,Ag,,,False,,,800.0,,0.1,1.03,20.5,73.34,15.57,10.1038/s41598-017-14920-w
+200,Solution-evaporation,FTO,c-TiO2,m-TiO2,MAPbI₃,spiro-MeOTAD,none,Au,,,True,100.0,20.0,100.0,,0.1,,,,17.2,10.1021/acs.jpclett.7b01508
+201,Evaporation-gas,FTO,SnO₂,none,Cs₀.₂₄FA₀.₇₆PbI3-xBrx,spiro-OMeTAD,none,Au,0.4,0.1,False,,,,471.0,,1.02,21.94,78.9,17.66,10.1039/d0se00088d
+202,Evaporation-gas,FTO,TiO2,none,MAPbI3,Spiro-OMeTAD,none,Au,,1.0,False,,,5.0,,0.045,1.01,23.66,72.4,17.3,10.1016/j.nanoen.2019.03.014
