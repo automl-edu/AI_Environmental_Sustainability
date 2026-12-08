@@ -1,0 +1,10 @@
+# Solar seminar: python -m pip install -r requirements.txt
+# Tested with Python 3.9, numpy 2.0.2, pandas 2.3.3, matplotlib 3.9.4, scikit-learn 1.6.1
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scikit-learn>=1.3
+jupyter
+
+# SHAP plots as in the paper (Task 2.6, research project C)
+shap
